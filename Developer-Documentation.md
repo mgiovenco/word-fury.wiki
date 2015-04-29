@@ -10,7 +10,9 @@ WordFury is free software: you can redistribute it and/or modify it under the te
 Getting the Code and Requirements
 =================================
 
-Simply fork the repository and you can pull down all the source code. 
+WordFury uses HTML5 and the Phaser framework and is primarily written in javascript.
+
+In order to get the code, simply fork the repository and you can pull down all the source code. 
 The only requirements are taken care of with the included .min.js files (Phaser and a CanvasInput).
 However, you can also get Phaser itself here: http://www.phaser.io/download/stable
 
