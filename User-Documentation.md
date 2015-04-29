@@ -1,6 +1,8 @@
 User Documentation
 ==================
 
+![game screenshot](http://i58.tinypic.com/50rxnr.png)
+
 Introduction
 ------------
 
