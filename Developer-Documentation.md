@@ -3,19 +3,19 @@ Introduction
 
 WordFury is a speed based word falling game. The player must quickly type the words that appear and fall from the top of the screen. They receive points for every correctly typed word and lose points if a word reaches the bottom of the screen. If the players points ever go negative they lose the game. If they can get through the entire wordlist then they win.
 
-WordFury is developed in HTML5 and uses the phaser.io framework. The code is structured following the phaser.io template. 
+WordFury is developed in HTML5 and uses the phaser framework. The code is structured following the phaser template. 
 
 General Guidelines
 ==================
 
-The guidelines are pretty broad at the moment. This is most of the developers first experience with HTML5 and particularly with phaser.io. 
+The guidelines are pretty broad at the moment. This is most of the developers first experience with HTML5 and particularly with phaser. 
 
 The major guidelines are to make sure you keep the overall structure intact. 
 
 System Structure
 =================
 
-The system follows the standard phaser.io template.
+The system follows the standard phaser template.
 
 The src directory holds everything all of the javascript files.
 
