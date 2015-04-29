@@ -77,6 +77,8 @@ If you want to add a state it gets a little more tricky:
 3. Now you can actually code the state in the .js file.
 4. Figure out what state should transition to your state and make the changes there. For example, if you wanted to add a harder difficulty or a different mode you could create a state called GameHard.js and then add a button to the main menu (MainMenu.js) that would start the gamehard state instead of the game state.
 
+There is one major "gotcha" worth mentioning. Most browsers will try to cache files to make themselves load pages faster. This isn't a big deal for WordFury **except** if you are modifying the word list. Since the word list is a json file it is automatically cached by most browsers. Simply clear your cache each time you make changes to the word list. This isn't too big of a deal because you can just clear the cache once you've added a lot of words to the list. You can also add your own new word list json files and for testing purposes just change the name each time.
+
 Learning Phaser
 ===============
 
