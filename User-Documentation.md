@@ -9,7 +9,7 @@ Introduction
 Game Requirements/Installation
 ------------------------------
 
-* Word Fury requires HTML5.  You can play the latest stable version by going to [wordfury.org](http://wordfury.org) and clicking on the "Play" button in the header, or by clicking [here.](http://wordfury.org/game/src/index.html)
+* Word Fury is played directly in your browser.  You can play the latest stable version by going to [wordfury.org](http://wordfury.org) and clicking on the "Play" button in the header, or by clicking [here.](http://wordfury.org/game/src/index.html)
 
 How to Play
 -----------
