@@ -5,6 +5,15 @@ Introduction
 
 WordFury is developed in HTML5 and uses the [Phaser](http://www.phaser.io/) framework.
 
+Getting the Code and Requirements
+=================================
+
+Simply fork the repository and you can pull down all the source code. 
+The only requirements are taken care of with the included .min.js files (Phaser and a CanvasInput).
+However, you can also get Phaser itself here: http://www.phaser.io/download/stable
+
+You might also want to have a server of some kind to run your code on. You can just open the index.html, but its preferred to use a server. An easy way is to install [Python](https://www.python.org/) and use their simple server by calling `python -m SimpleHTTPServer` in the directory with index.html. Check out this [page](http://www.pythonforbeginners.com/modules-in-python/how-to-use-simplehttpserver/) for more info.
+
 General Guidelines
 ==================
 
