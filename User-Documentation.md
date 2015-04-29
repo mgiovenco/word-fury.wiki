@@ -16,7 +16,7 @@ How to Play
 
 * You have reached the main page after the files have loaded and you see a screen that says Word Fury.
 
-* ** If you do not see a load screen, refresh your browser.
+    * If you do not see a load screen, refresh your browser.
 
 * There are buttons that will allow you to pick which theme you want to play with.
 
@@ -26,7 +26,7 @@ How to Play
 
 * The goal is to type each of the words in the text box before they reach the bottom of the screen.
 
-* **If you do not see a blinking cursor inside the text box, you will need to click in the text box before you will be able to type.
+    * If you do not see a blinking cursor inside the text box, you will need to click in the text box before you will be able to type.
 
 * You will score 10 points for each word you type correctly (hit the enter key to submit a typed word) and you will lose 10 points for any word you do not type in time.
 
