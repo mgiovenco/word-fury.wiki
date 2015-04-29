@@ -1,9 +1,11 @@
 Introduction
 ============
 
-[WordFury](http://wordfury.org/) is a speed based word falling game. The player must quickly type the words that appear and fall from the top of the screen. They receive points for every correctly typed word and lose points if a word reaches the bottom of the screen. If the players points ever go negative they lose the game. If they can get through most of the word list then they win.
+[WordFury](http://wordfury.org/) is an **open source** speed based word falling game. The player must quickly type the words that appear and fall from the top of the screen. They receive points for every correctly typed word and lose points if a word reaches the bottom of the screen. If the players points ever go negative they lose the game. If they can get through most of the word list then they win.
 
 WordFury is developed in HTML5 and uses the [Phaser](http://www.phaser.io/) framework.
+
+WordFury is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
 Getting the Code and Requirements
 =================================
@@ -84,6 +86,8 @@ Additionally, the code has rather verbose comments that should help show what is
 
 Contributing
 ============
+
+WordFury a open source game and is released under the GNU General Public License. See <http://www.gnu.org/licenses/> for more information. We welcome any and all contributors!
 
 If you discover a bug please add it to the issue tracker link. If you want to discuss potential features check out our mailing list [thread](https://groups.google.com/forum/#!topic/wordfury-users/YQ3miptyBTg).
 
