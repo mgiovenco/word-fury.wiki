@@ -10,7 +10,11 @@ General Guidelines
 
 The guidelines are pretty broad at the moment. This is most of the developers first experience with HTML5 and particularly with phaser. 
 
-The major guidelines are to make sure you keep the overall structure intact. 
+The major guidelines are to make sure you keep the overall structure intact.  Please do not submit any code in a pull request that does not function.  Bugs will always occur, but don't submit pull requests with functionality you aren't confident in.
+
+For Javascript guidelines, check out this resource: http://www.w3schools.com/js/js_conventions.asp
+
+For HTML guidelines, checkout out this resource: http://www.w3schools.com/website/web_quality.asp
 
 System Structure
 =================
