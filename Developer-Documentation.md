@@ -69,7 +69,7 @@ If you want to fix a bug or add a feature please fork the repo and submit a pull
 
 We also have a mailinglist (googlegroup) located here: https://groups.google.com/forum/#!forum/wordfury-users.
 
-We also have a website where you can play the game and get helpful information:
+We also have a website where you can play the game and get helpful information: http://wordfury.org/
 
 
 
