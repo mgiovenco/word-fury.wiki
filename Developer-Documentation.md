@@ -56,7 +56,7 @@ Learning Phaser
 
 The code is javascript, but since it uses the phaser framework, familarity with phaser is key (and probably more important than knowing javascript).
 
-The phaser website has plenty of examples and tutorials that can be found here:
+The phaser website has plenty of examples and tutorials that can be found here: https://phaser.io/learn
 
 Additionally, the code has rather verbose comments that should help show what is going on to newcomers.
 
@@ -67,7 +67,7 @@ If you discover a bug or think a feature would be cool, please add it to the iss
 
 If you want to fix a bug or add a feature please fork the repo and submit a pull request. We will check it out and (more likely than not) add it if its cool and fits into the phaser framework.
 
-We also have a mailinglist (googlegroup) located at https://groups.google.com/forum/#!forum/wordfury-users.
+We also have a mailinglist (googlegroup) located here: https://groups.google.com/forum/#!forum/wordfury-users.
 
 We also have a website where you can play the game and get helpful information:
 
