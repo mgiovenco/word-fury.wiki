@@ -32,8 +32,8 @@ How to Play
 
 * The more words you type correctly, the faster and more frequently words will fall.
 
-* If at any point you drop below 0 points, you lose.
-
 * The object of the game is to get the highest score you can before a total of 280 words have either been typed correctly or have hit the bottom.
+
+* If at any point you drop below 0 points, you lose.
 
 * After your game is over, simply refresh your browser to play again.
