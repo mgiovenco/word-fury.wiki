@@ -93,6 +93,8 @@ If you discover a bug please add it to the issue tracker link. If you want to di
 
 If you want to fix a bug or add a feature please fork the repo and submit a pull request. We will check it out and (more likely than not) add it if its cool and fits into the phaser framework.
 
+If you are unsure of how to use the issue tracker, check out https://guides.github.com/features/issues/
+
 We also have a mailinglist (googlegroup) located here: https://groups.google.com/forum/#!forum/wordfury-users.
 
 We also have a website where you can play the game and get helpful information: http://wordfury.org/
